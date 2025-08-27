@@ -12,9 +12,14 @@ Las funciones del plugins se detallan a continuación:
 1. [[Vista del estudiante]]
 2. [[Vista del profesor]]
 3. [[Vista de edición]]
+
    3.1. [[Creación, edición y eliminación de secciones]]
+
    3.2. [[Medatados de secciones y páginas]]
+
    3.3. [[Asignación de secciones a páginas]]
+
    3.4. [[Ordenamiento de páginas dentro de secciones]]
+
 4. [[Configuración global del bloque (admin)]]
 5. [[Consideraciones finales]]
